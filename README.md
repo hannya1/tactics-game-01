@@ -1,6 +1,8 @@
 # Saltlight Banner
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-turn--based%20tactics-f4b942)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+[![make.fun bounty](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/hannya1/tactics-game-01/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/hannya1/tactics-game-01/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
 [![License: MIT](https://img.shields.io/badge/license-MIT-3fd0c9)](LICENSE)
 [![No build step](https://img.shields.io/badge/build-none%20(static%20files)-274b57)](#play)
 
